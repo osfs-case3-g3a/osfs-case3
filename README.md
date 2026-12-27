@@ -29,7 +29,7 @@ Ordre des lignes dans [ihc_results.csv](results/ihc_results.csv) : POS_01, NEG_0
 **Test d’un choix méthodologique.** Sur IHC_TRT_01, le seuil 0–75 (utilisé par Westhaven pour les champs traités) donne **8,53 %**, contre **18,74 %** avec 0–120, soit une valeur inférieure de 54,5 % sur la même image. Preuves : [capture 0–75](results/ihc_test_0-75.png), [capture 0–120](results/ihc_test_0-120.png), [tableau](results/ihc_threshold_test.csv).
 
 ### Immunofluorescence (3 images)
-*Image > Color > Split Channels*, canal rouge, *Mean gray value* sur l’image entière, sans seuil ni binarisation. Ordre des lignes dans [if_results.csv](results/if_results.csv) : NEG, POS, TRT.
+*Image > Color > Split Channels*, canal rouge, *Mean gray value* sur l’image entière, sans seuil ni binarisation. Ordre des lignes dans [if_results.csv](results/if_results.csv) : NEG, POS, TRT. Preuve des réglages : [capture IF](results/proof_if_settings.png).
 
 ### Comptage vivant/mort (2 images)
 Canaux vert (vivantes) et rouge (mortes) ; seuil **78–255** (*Dark background*) pour les quatre comptages, valeur automatique obtenue sur le canal vert de VIAB_BEFORE ; *Apply*, *Fill Holes*, *Watershed* ; *Analyze Particles* : taille 200–Infinity px², circularité 0–1, objets de bordure exclus.
@@ -40,6 +40,8 @@ Canaux vert (vivantes) et rouge (mortes) ; seuil **78–255** (*Dark background*
 | Avant, mortes | [csv](results/viab_before_dead.csv) | [png](results/viab_before_dead.png) |
 | Après, vivantes | [csv](results/viab_after_live.csv) | [png](results/viab_after_live.png) |
 | Après, mortes | [csv](results/viab_after_dead.csv) | [png](results/viab_after_dead.png) |
+
+Preuve des réglages : [capture du comptage](results/proof_counting_settings.png).
 
 Fiabilité : les contours permettent un contrôle visuel. Watershed sépare des cellules accolées mais peut en fragmenter certaines.
 
